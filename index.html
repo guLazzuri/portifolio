@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Gustavo Lazzuri — AI & Full Stack Engineer. Java Spring Boot, .NET, Applied Machine Learning, Conversational Systems." />
+  <meta property="og:title" content="Gustavo Lazzuri — AI & Full Stack Engineer" />
+  <meta property="og:description" content="Building the future with AI and full-stack engineering." />
+  <meta property="og:type" content="website" />
+  <title>Gustavo Lazzuri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ─── GRAIN OVERLAY ─── -->
+<div class="grain"></div>
+
+<!-- ─── AMBIENT ORBS ─── -->
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+<div class="orb orb-3"></div>
+
+<!-- ─── NAV ─── -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#hero">GL<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="lang-toggle" id="langBtn" title="Switch language">EN / PT</button>
+      <a class="btn-nav" href="#contact">Hire Me</a>
+    </div>
+    <button class="nav-burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <!-- mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section id="hero" class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <p class="hero-tag" data-en="// AI & Full Stack Engineer" data-pt="// Engenheiro AI & Full Stack">// AI & Full Stack Engineer</p>
+      <h1 class="hero-name">
+        Gustavo<br>
+        <span class="outline">Lazzuri</span>
+      </h1>
+      <p class="hero-desc" 
+         data-en="Building intelligent systems that bridge conversational AI with scalable full-stack architecture. Based in São Paulo."
+         data-pt="Construindo sistemas inteligentes que unem IA conversacional com arquitetura full-stack escalável. Baseado em São Paulo.">
+        Building intelligent systems that bridge conversational AI with scalable full-stack architecture. Based in São Paulo.
+      </p>
+      <div class="hero-cta">
+        <a class="btn-primary" href="#contact" data-en="Let's Talk" data-pt="Vamos Conversar">Let's Talk</a>
+        <a class="btn-ghost" href="#projects" data-en="See My Work" data-pt="Ver Projetos">See My Work</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        <span data-en="Open to opportunities" data-pt="Aberto a oportunidades">Open to opportunities</span>
+      </div>
+      <div class="hero-stat-grid">
+        <div class="hero-stat">
+          <span class="stat-num">3+</span>
+          <span class="stat-label" data-en="Years Experience" data-pt="Anos Exp.">Years Exp.</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-num">15+</span>
+          <span class="stat-label" data-en="Projects Built" data-pt="Projetos">Projects</span>
+        </div>
+      </div>
+      <div class="hero-stack">
+        <span>Java</span><span>Spring Boot</span><span>React</span>
+        <span>Python</span><span>OpenAI</span><span>.NET</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span data-en="Scroll" data-pt="Role">Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ─── MARQUEE ─── -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="m-accent">◆</span><span>Spring Boot</span>
+    <span class="m-accent">◆</span><span>Machine Learning</span>
+    <span class="m-accent">◆</span><span>Deep Learning</span>
+    <span class="m-accent">◆</span><span>Computer Vision</span>
+    <span class="m-accent">◆</span><span>OpenAI API</span>
+    <span class="m-accent">◆</span><span>React & Next.js</span>
+    <span class="m-accent">◆</span><span>WhatsApp API</span>
+    <span class="m-accent">◆</span><span>Azure DevOps</span>
+    <span class="m-accent">◆</span><span>Docker</span>
+    <span class="m-accent">◆</span><span>TensorFlow</span>
+    <!-- duplicate -->
+    <span class="m-accent">◆</span><span>Spring Boot</span>
+    <span class="m-accent">◆</span><span>Machine Learning</span>
+    <span class="m-accent">◆</span><span>Deep Learning</span>
+    <span class="m-accent">◆</span><span>Computer Vision</span>
+    <span class="m-accent">◆</span><span>OpenAI API</span>
+    <span class="m-accent">◆</span><span>React & Next.js</span>
+    <span class="m-accent">◆</span><span>WhatsApp API</span>
+    <span class="m-accent">◆</span><span>Azure DevOps</span>
+    <span class="m-accent">◆</span><span>Docker</span>
+    <span class="m-accent">◆</span><span>TensorFlow</span>
+  </div>
+</div>
+
+<!-- ─── ABOUT ─── -->
+<section id="about" class="section reveal">
+  <div class="container">
+    <p class="sec-label" data-en="About Me" data-pt="Sobre Mim">About Me</p>
+    <div class="about-grid">
+      <div class="about-text">
+        <h2 class="sec-title" data-en="Engineer. Builder.<br>Problem Solver." data-pt="Engenheiro. Criador.<br>Solucionador.">Engineer. Builder.<br>Problem Solver.</h2>
+        <p data-en="I'm a Full Stack and AI engineer based in São Paulo with a passion for building systems that actually work — from scalable REST APIs to machine learning models that support real decisions. I founded Jesse, an AI-powered SaaS for restaurants, where I handled every layer: from Java Spring Boot backend to WhatsApp NLP integrations." 
+           data-pt="Sou engenheiro Full Stack e AI em São Paulo com paixão por construir sistemas que realmente funcionam — de APIs REST escaláveis a modelos de machine learning que suportam decisões reais. Fundei a Jesse, um SaaS de IA para restaurantes, onde cuidei de cada camada: do backend Java Spring Boot às integrações NLP via WhatsApp.">
+          I'm a Full Stack and AI engineer based in São Paulo with a passion for building systems that actually work — from scalable REST APIs to machine learning models that support real decisions. I founded Jesse, an AI-powered SaaS for restaurants, where I handled every layer: from Java Spring Boot backend to WhatsApp NLP integrations.
+        </p>
+        <p style="margin-top:1.2rem" 
+           data-en="I believe great software is a balance between clean architecture and real-world impact. English fluent, always learning." 
+           data-pt="Acredito que um ótimo software é equilíbrio entre arquitetura limpa e impacto real. Inglês fluente, sempre aprendendo.">
+          I believe great software is a balance between clean architecture and real-world impact. English fluent, always learning.
+        </p>
+        <div class="about-badges">
+          <span class="badge" data-en="🎓 FIAP – Systems Analysis" data-pt="🎓 FIAP – Análise de Sistemas">🎓 FIAP – Systems Analysis</span>
+          <span class="badge">🇧🇷 São Paulo</span>
+          <span class="badge" data-en="🌐 English – Fluent" data-pt="🌐 Inglês – Fluente">🌐 English – Fluent</span>
+          <span class="badge" data-en="🚀 Founder @ Jesse" data-pt="🚀 Fundador @ Jesse">🚀 Founder @ Jesse</span>
+        </div>
+      </div>
+      <div class="about-edu">
+        <p class="about-edu-label" data-en="Education" data-pt="Formação">Education</p>
+        <div class="edu-item">
+          <div class="edu-icon">🎓</div>
+          <div>
+            <p class="edu-degree" data-en="Systems Analysis & Development" data-pt="Análise e Desenvolvimento de Sistemas">Systems Analysis & Development</p>
+            <p class="edu-school">FIAP · 2024 – 2025</p>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-icon">📊</div>
+          <div>
+            <p class="edu-degree" data-en="Finance Technician" data-pt="Técnico em Finanças">Finance Technician</p>
+            <p class="edu-school">ETEC Camargo Aranha · 2021 – 2023</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SKILLS ─── -->
+<section id="skills" class="section reveal">
+  <div class="container">
+    <p class="sec-label" data-en="Tech Stack" data-pt="Tecnologias">Tech Stack</p>
+    <h2 class="sec-title" data-en="Tools &<br>Technologies" data-pt="Ferramentas &<br>Tecnologias">Tools &<br>Technologies</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <p class="skill-cat" data-en="Languages" data-pt="Linguagens">Languages</p>
+        <div class="tags">
+          <span class="tag">Java</span><span class="tag">C# (.NET)</span>
+          <span class="tag">Python</span><span class="tag">TypeScript</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <p class="skill-cat" data-en="AI & Data" data-pt="IA & Dados">AI & Data</p>
+        <div class="tags">
+          <span class="tag">Machine Learning</span><span class="tag">Deep Learning</span>
+          <span class="tag">NLP</span><span class="tag">Computer Vision</span>
+          <span class="tag">TensorFlow</span><span class="tag">Scikit-learn</span>
+          <span class="tag">OpenCV</span><span class="tag">Pandas</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <p class="skill-cat" data-en="Backend & Architecture" data-pt="Backend & Arquitetura">Backend & Architecture</p>
+        <div class="tags">
+          <span class="tag">Spring Boot</span><span class="tag">ASP.NET Core</span>
+          <span class="tag">REST APIs</span><span class="tag">Clean Architecture</span>
+          <span class="tag">JWT Auth</span><span class="tag">Webhooks</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <p class="skill-cat">Frontend</p>
+        <div class="tags">
+          <span class="tag">React</span><span class="tag">Next.js</span>
+          <span class="tag">Blazor</span><span class="tag">Tailwind CSS</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <p class="skill-cat" data-en="Databases" data-pt="Bancos de Dados">Databases</p>
+        <div class="tags">
+          <span class="tag">Oracle</span><span class="tag">SQL Server</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <p class="skill-cat" data-en="DevOps & Integrations" data-pt="DevOps & Integrações">DevOps & Integrations</p>
+        <div class="tags">
+          <span class="tag">Git</span><span class="tag">Docker</span>
+          <span class="tag">Azure DevOps</span><span class="tag">OpenAI API</span>
+          <span class="tag">WhatsApp Business API</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── EXPERIENCE ─── -->
+<section id="experience" class="section reveal">
+  <div class="container">
+    <p class="sec-label" data-en="Experience" data-pt="Experiência">Experience</p>
+    <h2 class="sec-title" data-en="Where I've<br>Worked" data-pt="Onde<br>Trabalhei">Where I've<br>Worked</h2>
+
+    <div class="timeline">
+
+      <div class="exp-card">
+        <div class="exp-header">
+          <div>
+            <p class="exp-role" data-en="Founder & Full Stack Engineer" data-pt="Fundador & Engenheiro Full Stack">Founder & Full Stack Engineer</p>
+            <p class="exp-company">Jesse <span class="exp-loc">· São Paulo</span></p>
+          </div>
+          <span class="exp-date">Jan 2026 – <span data-en="Present" data-pt="Atual">Present</span></span>
+        </div>
+        <ul class="exp-list">
+          <li data-en="Founded and developed an AI-powered SaaS for restaurant operations and conversational ordering via WhatsApp." 
+              data-pt="Fundei e desenvolvi um SaaS com IA para operações de restaurante e pedidos conversacionais via WhatsApp.">
+            Founded and developed an AI-powered SaaS for restaurant operations and conversational ordering via WhatsApp.</li>
+          <li data-en="Architected the system end-to-end: backend, frontend, and all integrations." 
+              data-pt="Arquitetei o sistema de ponta a ponta: backend, frontend e todas as integrações.">
+            Architected the system end-to-end: backend, frontend, and all integrations.</li>
+          <li data-en="Built scalable backend with Java Spring Boot, REST APIs, and Spring Data JPA." 
+              data-pt="Construí backend escalável com Java Spring Boot, REST APIs e Spring Data JPA.">
+            Built scalable backend with Java Spring Boot, REST APIs, and Spring Data JPA.</li>
+          <li data-en="Integrated WhatsApp Business API with OpenAI NLP and speech-to-text processing." 
+              data-pt="Integrei WhatsApp Business API com OpenAI NLP e processamento de fala.">
+            Integrated WhatsApp Business API with OpenAI NLP and speech-to-text processing.</li>
+          <li data-en="Developed frontend with Next.js, React, TypeScript and Tailwind CSS for real-time kitchen management." 
+              data-pt="Desenvolvi frontend com Next.js, React, TypeScript e Tailwind CSS para gestão de cozinha em tempo real.">
+            Developed frontend with Next.js, React, TypeScript and Tailwind CSS for real-time kitchen management.</li>
+          <li data-en="Implemented auth, role-based access control, and AES encryption." 
+              data-pt="Implementei autenticação, controle de acesso por papéis e criptografia AES.">
+            Implemented auth, role-based access control, and AES encryption.</li>
+        </ul>
+        <div class="exp-tags">
+          <span class="tag">Java</span><span class="tag">Spring Boot</span>
+          <span class="tag">Next.js</span><span class="tag">React</span>
+          <span class="tag">TypeScript</span><span class="tag">OpenAI API</span>
+          <span class="tag">WhatsApp API</span><span class="tag">Docker</span>
+        </div>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-header">
+          <div>
+            <p class="exp-role" data-en="Full Stack Developer" data-pt="Desenvolvedor Full Stack">Full Stack Developer</p>
+            <p class="exp-company">SPO Transportes <span class="exp-loc">· São Paulo</span></p>
+          </div>
+          <span class="exp-date">Jan 2025 – Jan 2026</span>
+        </div>
+        <ul class="exp-list">
+          <li data-en="Enhanced internal enterprise systems used across multiple departments." 
+              data-pt="Aprimorei sistemas internos corporativos utilizados em múltiplos departamentos.">
+            Enhanced internal enterprise systems used across multiple departments.</li>
+          <li data-en="Developed full-stack solutions using .NET, Blazor, and SQL Server." 
+              data-pt="Desenvolvi soluções full-stack usando .NET, Blazor e SQL Server.">
+            Developed full-stack solutions using .NET, Blazor, and SQL Server.</li>
+          <li data-en="Increased customer service response speed by 30% through system improvements." 
+              data-pt="Aumentei a velocidade de atendimento ao cliente em 30% com melhorias de sistema.">
+            Increased customer service response speed by 30% through system improvements.</li>
+        </ul>
+        <div class="exp-tags">
+          <span class="tag">.NET</span><span class="tag">Blazor</span><span class="tag">SQL Server</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── PROJECTS ─── -->
+<section id="projects" class="section reveal">
+  <div class="container">
+    <p class="sec-label" data-en="Projects" data-pt="Projetos">Projects</p>
+    <h2 class="sec-title" data-en="Things I've<br>Built" data-pt="Coisas que<br>Construí">Things I've<br>Built</h2>
+    <div class="projects-grid">
+
+      <div class="project-card featured">
+        <div class="project-tag-top" data-en="Featured" data-pt="Destaque">Featured</div>
+        <h3 class="project-name">Jesse</h3>
+        <p class="project-sub" data-en="AI SaaS Platform · 2026 – Present" data-pt="Plataforma SaaS com IA · 2026 – Presente">AI SaaS Platform · 2026 – Present</p>
+        <p class="project-desc" 
+           data-en="AI-powered restaurant management platform with conversational WhatsApp ordering, real-time kitchen dashboard, NLP processing, and speech-to-text. Full system built from scratch as sole engineer and founder."
+           data-pt="Plataforma de gestão de restaurante com IA, pedidos conversacionais via WhatsApp, dashboard de cozinha em tempo real, processamento NLP e fala para texto. Sistema completo construído do zero como único engenheiro e fundador.">
+          AI-powered restaurant management platform with conversational WhatsApp ordering, real-time kitchen dashboard, NLP processing, and speech-to-text. Full system built from scratch as sole engineer and founder.
+        </p>
+        <div class="project-tags">
+          <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">OpenAI API</span>
+          <span class="tag">WhatsApp API</span><span class="tag">Next.js</span><span class="tag">Docker</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3 class="project-name">Vehicle Management System</h3>
+        <p class="project-sub">Mottu · 2025</p>
+        <p class="project-desc" 
+           data-en="Fleet management platform to centralize vehicle and maintenance data. RESTful APIs with ASP.NET Core 8 and Oracle, applying Repository Pattern, DTOs, HATEOAS, health checks, Swagger, and xUnit tests."
+           data-pt="Plataforma de gestão de frotas para centralizar dados de veículos e manutenção. APIs RESTful com ASP.NET Core 8 e Oracle, aplicando Repository Pattern, DTOs, HATEOAS, health checks, Swagger e testes com xUnit.">
+          Fleet management platform to centralize vehicle and maintenance data. RESTful APIs with ASP.NET Core 8 and Oracle, applying Repository Pattern, DTOs, HATEOAS, health checks, Swagger, and xUnit tests.
+        </p>
+        <div class="project-tags">
+          <span class="tag">ASP.NET Core 8</span><span class="tag">Oracle</span><span class="tag">xUnit</span><span class="tag">HATEOAS</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3 class="project-name">Bitcoin Market Analysis AI</h3>
+        <p class="project-sub">2025</p>
+        <p class="project-desc" 
+           data-en="AI-driven system for Bitcoin investment decisions. ML features: RSI, MACD, Bollinger Bands, EMA, volatility, and sentiment. Predictive models achieving ~95% accuracy with automated buy/sell/hold signals."
+           data-pt="Sistema de IA para decisões de investimento em Bitcoin. Features de ML: RSI, MACD, Bandas de Bollinger, EMA, volatilidade e sentimento. Modelos preditivos com ~95% de precisão e sinais automáticos de compra/venda.">
+          AI-driven system for Bitcoin investment decisions. ML features: RSI, MACD, Bollinger Bands, EMA, volatility, and sentiment. Predictive models achieving ~95% accuracy with automated buy/sell/hold signals.
+        </p>
+        <div class="project-tags">
+          <span class="tag">TensorFlow</span><span class="tag">Scikit-learn</span><span class="tag">Python</span><span class="tag">Pandas</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── CONTACT ─── -->
+<section id="contact" class="section reveal">
+  <div class="container">
+    <p class="sec-label" data-en="Contact" data-pt="Contato">Contact</p>
+    <div class="contact-wrapper">
+      <h2 class="contact-title">
+        <span data-en="Let's build" data-pt="Vamos">Let's build</span><br>
+        <span class="outline" data-en="something great" data-pt="construir algo">something great</span>
+      </h2>
+      <p class="contact-sub" data-en="Open to full-time roles, freelance projects, and AI collaborations." data-pt="Aberto a vagas full-time, projetos freelance e colaborações em IA.">
+        Open to full-time roles, freelance projects, and AI collaborations.
+      </p>
+
+      <div class="contact-actions">
+        <!-- WhatsApp -->
+        <a class="contact-btn whatsapp" href="https://wa.me/5511976217619?text=Hi%20Gustavo%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20talk!" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.556 4.113 1.528 5.844L.057 23.4l5.69-1.493C7.354 22.929 9.624 23.5 12 23.5 18.627 23.5 24 18.127 24 11.5S18.627 0 12 0zm0 21.5c-2.099 0-4.051-.62-5.683-1.684l-.407-.243-4.218 1.107 1.127-4.118-.265-.423C1.622 14.491 1 12.814 1 11c0-6.065 4.935-11 11-11s11 4.935 11 11-4.935 11-11 11z"/></svg>
+          <span data-en="Message on WhatsApp" data-pt="Mensagem no WhatsApp">Message on WhatsApp</span>
+        </a>
+
+        <!-- Email -->
+        <a class="contact-btn email" href="mailto:Gulazzuri@gmail.com?subject=Let's%20work%20together&body=Hi%20Gustavo," target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>Gulazzuri@gmail.com</span>
+        </a>
+
+        <!-- LinkedIn -->
+        <a class="contact-btn linkedin" href="https://www.linkedin.com/in/gustavolazzuri" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          <span>LinkedIn</span>
+        </a>
+      </div>
+
+      <!-- Resume Downloads -->
+      <div class="resume-downloads">
+        <p class="resume-label" data-en="Download Resume" data-pt="Baixar Currículo">Download Resume</p>
+<div class="resume-btns">
+  <a class="resume-btn"
+     href="assets/resumes/Gustavo_Lazzuri_Resume_EN.pdf"
+     target="_blank"
+     rel="noopener">
+    <span>English Version</span>
+  </a>
+
+  <a class="resume-btn"
+     href="assets/resumes/Gustavo_Lazzuri_Curriculo_PT.pdf"
+     target="_blank"
+     rel="noopener">
+    <span>Portuguese Version</span>
+  </a>
+</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-logo">GL<span class="dot">.</span></div>
+    <p class="footer-copy" data-en="Gustavo Lazzuri · AI & Full Stack Engineer · São Paulo" data-pt="Gustavo Lazzuri · Engenheiro AI & Full Stack · São Paulo">
+      Gustavo Lazzuri · AI & Full Stack Engineer · São Paulo
+    </p>
+    <a class="footer-gh" href="https://github.com/Gulazzuri" target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+      GitHub
+    </a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
